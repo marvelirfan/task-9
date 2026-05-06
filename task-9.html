@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TASK-9</title>
+
+<style>
+.container{
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "main sidebar"
+    "footer footer";
+  grid-template-columns: 3fr 1fr;
+  gap: 10px;
+}
+
+header{
+  grid-area: header;
+  background: rgb(65, 7, 239);
+  padding: 20px;
+  text-align: center;
+}
+
+nav{
+  grid-area: nav;
+  background: lightgreen;
+  padding: 15px;
+  text-align: center;
+}
+
+main{
+  grid-area: main;
+  background: lightgray;
+  padding: 20px;
+}
+
+aside{
+  grid-area: sidebar;
+  background: lightyellow;
+  padding: 20px;
+}
+
+footer{
+  grid-area: footer;
+  background: lightcoral;
+  padding: 15px;
+  text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h2>YAMAHA</h2>
+</header>
+
+<nav>
+Home | About | Services | Contact
+</nav>
+
+<main>
+<h3>Yamaha Corporation (Music & Audio)</h3>
+<p>Musical Instruments: 
+    A complete range including pianos, keyboards, guitars, drums, and brass/woodwind instruments.</p>
+</main>
+
+<aside>
+<h3>Sidebar</h3>
+<p>Additional information here.</p>
+</aside>
+
+<footer>
+<p>Website Footer</p>
+</footer>
+
+</div>
+
+</body>
+</html>
